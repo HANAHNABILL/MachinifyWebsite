@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f3a5f,100:2d7d9a&height=200&section=header&text=Machinify&fontColor=ffffff&fontSize=52&animation=fadeIn&desc=Predictive%20Maintenance%20Web%20Dashboard&descAlignY=58&descSize=18" alt="Machinify: predictive maintenance web dashboard" width="100%">
+  <img src="banner.svg" alt="Machinify: smart industrial machine monitoring web dashboard" width="100%">
 </p>
 
 <p align="center">
@@ -12,12 +12,20 @@
 </p>
 
 <p align="center">
-  <a href="#-features">Features</a> · <a href="#-project-structure">Structure</a> · <a href="#-running-locally">Running locally</a> · <a href="#-author">Author</a>
+  <a href="#-features">Features</a> · <a href="#-project-structure">Structure</a> · <a href="#-author">Author</a>
 </p>
 
 ---
 
 A web interface for monitoring industrial machines, part of the **Machinify** predictive maintenance project. The goal is to help maintenance teams spot problems before a machine fails.
+
+This repository showcases the web interface and server entry point; backend routes and data models are not included.
+
+## 📱 Mobile app design
+
+The UI/UX design of the Machinify companion app.
+
+![Machinify mobile app design by Hana Nabil](app-design.png)
 
 ## ✨ Features
 
@@ -42,21 +50,10 @@ A web interface for monitoring industrial machines, part of the **Machinify** pr
 | `index.js` | Express server entry point |
 | `index.html` | Landing page |
 | `login.html`, `signup.html` | Account pages |
+| `about.html` | About the project and team |
 | `Dashboard.html` | Machine management and monitoring |
 | `failed-machines.html` | Machine status overview |
 | `auth.js`, `users.js` | Frontend authentication and user helpers |
-
-## 🚀 Running locally
-
-> **Note:** `package.json`, `routes/` and `models/` are not in this repository yet, so the server cannot run from a fresh clone.
-
-Once those files are added:
-
-1. Clone the repository: `git clone https://github.com/HANAHNABILL/MachinifyWebsite.git`
-2. Install dependencies: `npm install`
-3. Create a `.env` file containing `MONGODB_URI=your_connection_string`
-4. Start the server: `node index.js`
-5. Open `http://localhost:3000`
 
 ## 👋 Author
 
